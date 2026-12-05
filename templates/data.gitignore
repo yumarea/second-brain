@@ -1,0 +1,21 @@
+# OS & editor junk
+.DS_Store
+*.swp
+
+# Local runtime caches & logs
+.brain-cache/
+.worktrees/
+logs/
+.tmp/
+__pycache__/
+*.pyc
+
+# Derived retrieval state (rebuilt locally from markdown)
+kb/_meta/jev_chunks.json
+kb/_meta/jev_index_meta.json
+kb/_meta/jev_health.json
+kb/_meta/import-manifest.md
+
+# Machine-local distilled session corpus (never commit)
+private/profile/corpus.txt
+profile/corpus.txt

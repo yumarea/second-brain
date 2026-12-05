@@ -1,0 +1,6 @@
+{
+  "name": "brain-team",
+  "displayName": "Second Brain Team",
+  "version": "1.0.0",
+  "description": "Specialized 4-role agent team for maintaining and evolving the second-brain framework and personal knowledge repositories (knowledge architecture, retrieval & eval, automation/portability, and read-only QA review)."
+}

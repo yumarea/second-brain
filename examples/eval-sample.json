@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "second-brain-sample-v1",
+  "target_source_hits_at_5": 3,
+  "questions": [
+    {
+      "id": "sample-current-status",
+      "category": "project-current",
+      "query": "alpha-service current deployment status",
+      "acceptable_sources": [
+        {
+          "file": "projects/alpha-service.md",
+          "heading_pattern": "^Current status$"
+        }
+      ],
+      "evidence_patterns": [
+        "staging",
+        "pending"
+      ]
+    },
+    {
+      "id": "sample-layered-recall",
+      "category": "maintenance",
+      "query": "layered retrieval archive filtering configuration",
+      "acceptable_sources": [
+        {
+          "file": "tech/retrieval-setup.md",
+          "heading_pattern": ".*"
+        }
+      ],
+      "evidence_patterns": [
+        "brain\\.config\\.json",
+        "archive"
+      ]
+    },
+    {
+      "id": "sample-working-rule",
+      "category": "method",
+      "query": "database migration rollback checklist",
+      "acceptable_sources": [
+        {
+          "file": "tech/knowledge-cards/migration-safety.md",
+          "heading_pattern": ".*"
+        }
+      ],
+      "evidence_patterns": [
+        "rollback",
+        "backup"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Local temporary / cache / logs
+.DS_Store
+*.swp
+.brain-cache/
+.worktrees/
+logs/
+.tmp/
+__pycache__/
+*.pyc
+profile/corpus.txt

@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this file to <DATA_DIR>/brain.config.json to configure the 4-layer data vault & retrieval policy.",
+  "schema_version": 1,
+  "layout": {
+    "private_dir": "private",
+    "kb_dir": "kb",
+    "skills_dir": "skills",
+    "deliverables_dir": "deliverables"
+  },
+  "retrieval": {
+    "archive_paths": [
+      "projects/archive/"
+    ],
+    "low_priority_paths": [
+      "tech/daily-briefs/",
+      "content/"
+    ],
+    "exclude_archive_from_default": true,
+    "exclude_low_priority_from_default": true,
+    "exclude_private_from_default": false,
+    "allow_private_to_remote_reranker": false,
+    "archive_weight": 0.3,
+    "low_priority_weight": 0.45
+  }
+}
