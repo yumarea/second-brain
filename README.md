@@ -1,6 +1,8 @@
-# second-brain — 可复用的个人第二大脑引擎
+# Second Brain · Markdown 知识库
 
-一个**纯 Markdown + Git** 的个人第二大脑与跨 AI 客户端技能框架（支持 Codex、Claude Code、DeepSeek Harness、Antigravity）。
+**Find the note behind an answer.** Search Markdown files locally, review the matching passages and reuse them in your AI assistant. The npm package provides the tools and Skills. Your notes live in a separate directory that you control.
+
+把项目决策、技术笔记和工作规则保存在自己的 Markdown 文件里。比如要核对“上次上线前约定了哪些回滚条件”，可以先检索原始笔记，打开命中的段落，再让助手根据原文回答。支持 Codex、Claude Code、DeepSeek Harness 和 Antigravity。
 
 本仓库采用**「公共引擎与个人数据分离」**设计：
 - **`second-brain`（本仓库）**：可开源复用的检索引擎、策展技能、周期调度与安装脚本，不含任何个人隐私数据。
@@ -10,11 +12,19 @@
 
 ## 通过 npm 安装
 
-在长期保留的工具目录中执行以下命令。安装需要 Bash 和 Python 3。第一步只下载引擎，第二步会配置当前用户的技能链接和独立数据目录。
+Install in a persistent project directory with Bash, Python 3 and Git available. The first command downloads the engine. Run the second to create your data directory and link the Skills for the current user.
+
+请在长期保留的工具目录中执行。第一步只下载引擎，第二步会配置当前用户的技能链接和独立数据目录。
 
 ```sh
 npm install --save-exact aicg-second-brain
 bash node_modules/aicg-second-brain/install.sh --data-dir "$HOME/brain"
+```
+
+首次安装后，确认 `$HOME/brain/brain.config.json` 已生成。打开 `$HOME/brain/kb/projects/`，用 Markdown 写一条项目决策，然后在工具目录运行下面的命令建立本地索引。
+
+```sh
+python3 node_modules/aicg-second-brain/tools/jev_recall.py build
 ```
 
 请保留引擎安装目录，技能链接会指向这里。个人数据应始终放在包目录外。

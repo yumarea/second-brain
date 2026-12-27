@@ -1,8 +1,8 @@
 {
   "name": "aicg-second-brain",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
-  "description": "Markdown knowledge base engine with local retrieval and portable agent skills. Requires Python 3 and Bash.",
+  "description": "Search Markdown notes locally with BM25, retrieve source passages for AI assistants and keep your personal knowledge base separate from the tools.",
   "files": [
     ".agents/plugins/brain-team/",
     "AGENTS.md",
@@ -24,5 +24,22 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
-  }
+  },
+  "keywords": [
+    "aicg",
+    "second-brain",
+    "personal-knowledge-management",
+    "knowledge-base",
+    "markdown",
+    "local-search",
+    "bm25",
+    "information-retrieval",
+    "full-text-search",
+    "agent-skills",
+    "codex",
+    "claude-code",
+    "antigravity",
+    "python"
+  ],
+  "homepage": "https://github.com/yumarea/second-brain#readme"
 }
