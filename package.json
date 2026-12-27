@@ -1,0 +1,28 @@
+{
+  "name": "aicg-second-brain",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Markdown knowledge base engine with local retrieval and portable agent skills. Requires Python 3 and Bash.",
+  "files": [
+    ".agents/plugins/brain-team/",
+    "AGENTS.md",
+    "examples/eval-sample.json",
+    "install.sh",
+    "skills/",
+    "templates/",
+    "tools/*.py",
+    "tools/*.sh",
+    "!tools/test_*.py"
+  ],
+  "scripts": {
+    "test": "python3 -B -m unittest discover -s tools -p 'test_*.py' -v"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumarea/second-brain.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

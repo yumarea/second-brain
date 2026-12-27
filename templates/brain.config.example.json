@@ -7,6 +7,9 @@
     "skills_dir": "skills",
     "deliverables_dir": "deliverables"
   },
+  "skills": {
+    "extra_links": []
+  },
   "retrieval": {
     "archive_paths": [
       "projects/archive/"

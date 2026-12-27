@@ -94,6 +94,25 @@ fi
 
 BRAIN_SKILL_MODE="${BRAIN_SKILL_MODE:-core}"
 BRAIN_EXTRA_SKILLS="${BRAIN_EXTRA_SKILLS:-}"
+if [ -f "$DATA_DIR/brain.config.json" ] && command -v python3 >/dev/null 2>&1; then
+  _config_extra_links="$(python3 - "$DATA_DIR/brain.config.json" <<'PY' 2>/dev/null || true
+import json
+import sys
+
+try:
+    with open(sys.argv[1], encoding="utf-8") as fh:
+        data = json.load(fh)
+    links = data.get("skills", {}).get("extra_links", [])
+    if isinstance(links, list):
+        print(" ".join(str(x).strip() for x in links if isinstance(x, str) and x.strip()))
+except Exception:
+    pass
+PY
+)"
+  if [ -n "$_config_extra_links" ]; then
+    BRAIN_EXTRA_SKILLS="${BRAIN_EXTRA_SKILLS:+$BRAIN_EXTRA_SKILLS }$_config_extra_links"
+  fi
+fi
 if [ "$BRAIN_SKILL_MODE" != "core" ] && [ "$BRAIN_SKILL_MODE" != "all" ]; then
   echo "Invalid BRAIN_SKILL_MODE: $BRAIN_SKILL_MODE (expected core or all)" >&2
   exit 2

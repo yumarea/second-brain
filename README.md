@@ -8,6 +8,17 @@
 
 ---
 
+## 通过 npm 安装
+
+在长期保留的工具目录中执行以下命令。安装需要 Bash 和 Python 3。第一步只下载引擎，第二步会配置当前用户的技能链接和独立数据目录。
+
+```sh
+npm install --save-exact aicg-second-brain
+bash node_modules/aicg-second-brain/install.sh --data-dir "$HOME/brain"
+```
+
+请保留引擎安装目录，技能链接会指向这里。个人数据应始终放在包目录外。
+
 ## 目录结构
 
 ```text
